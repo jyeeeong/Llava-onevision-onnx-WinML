@@ -1,0 +1,27 @@
+# Build outputs
+bin/
+obj/
+.vs/
+
+# User-specific
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Models / Large assets (DO NOT COMMIT)
+*.onnx
+tokenizer.json
+prompt_caption_ids.txt
+prompt_*_ids.txt
+final/
+models/
+weights/
+*.safetensors
+*.pt
+*.pth
+
+# OS
+.DS_Store
+Thumbs.db
