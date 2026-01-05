@@ -25,3 +25,11 @@ weights/
 # OS
 .DS_Store
 Thumbs.db
+
+
+*.onnx
+*.onnx.data
+*.data
+final/
+models/
+weights/
